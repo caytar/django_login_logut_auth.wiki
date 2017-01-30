@@ -7,18 +7,17 @@ Only required django application is **django-bootstrap3**, so please install it 
 
 Then in settings.py add these :
 
-**INSTALLED_APPS = [**
+**INSTALLED_APPS = [
 
-    **....**
+    ....
 
-    **'bootstrap3',**
+    'bootstrap3',
 
-    **'useraccounts',**
+    'useraccounts',
 
+    ....
 
-    **....**
-
-**]**
+]**
 
 
 
