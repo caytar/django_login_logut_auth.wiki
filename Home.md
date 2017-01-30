@@ -21,23 +21,23 @@ INSTALLED_APPS = [
 
 
 
-**TEMPLATES = [**
+TEMPLATES = [
 
-    **{**
+    {
 
-        **....**
+        ....
 
-        **'DIRS': [**
+        'DIRS': [
 
-            **BASE_DIR + '/STATIK/templates/',**
+            BASE_DIR + '/STATIK/templates/',
 
-        **]**
+        ]
 
-        **.....**
+        .....
 
-    **}**
+    }
 
-**]**
+]
 
 
 
